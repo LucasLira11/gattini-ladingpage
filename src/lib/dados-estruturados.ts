@@ -1,3 +1,5 @@
+import { SITE_URL as SITE } from "./site";
+
 /**
  * Dados estruturados (schema.org) da clínica.
  *
@@ -17,13 +19,6 @@
  *
  * Todos os valores abaixo foram conferidos no perfil da clínica no Google.
  */
-
-/**
- * Endereço público do site. Enquanto a clínica não apontar o domínio próprio,
- * é o endereço de homologação. TROCAR AQUI na publicação definitiva — os
- * identificadores abaixo usam esta base.
- */
-const SITE = "https://gattini-ladingpage.vercel.app";
 
 /** Perfil da clínica no Google, pelo identificador permanente do local. */
 const PERFIL_GOOGLE = "https://maps.google.com/?cid=15877131859760372136";

@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { enderecoCanonico } from "@/lib/site";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { Hero } from "@/components/site/Hero";
 import { About } from "@/components/site/About";
@@ -10,7 +11,9 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 
 export const Route = createFileRoute("/")({
   head: () => ({
+    links: enderecoCanonico("/").links,
     meta: [
+      ...enderecoCanonico("/").meta,
       { title: "Clínica Gattini" },
       {
         name: "description",
