@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { enderecoCanonico } from "@/lib/site";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { ParentalHero } from "@/components/parental/ParentalHero";
@@ -8,7 +9,9 @@ import { PorOndeComecar } from "@/components/parental/PorOndeComecar";
 
 export const Route = createFileRoute("/controle-parental")({
   head: () => ({
+    links: enderecoCanonico("/controle-parental").links,
     meta: [
+      ...enderecoCanonico("/controle-parental").meta,
       { title: "Controle Parental — Clínica Gattini" },
       {
         name: "description",
