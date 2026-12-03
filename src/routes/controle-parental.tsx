@@ -9,8 +9,10 @@ import { PorOndeComecar } from "@/components/parental/PorOndeComecar";
 
 export const Route = createFileRoute("/controle-parental")({
   head: () => ({
-    links: enderecoCanonico("/controle-parental").links,
     meta: [
+      // Página entregue pela clínica por link direto: fora do menu e fora da
+      // busca do Google. O og:url mantém a prévia no WhatsApp.
+      { name: "robots", content: "noindex" },
       ...enderecoCanonico("/controle-parental").meta,
       { title: "Controle Parental — Clínica Gattini" },
       {
