@@ -12,7 +12,6 @@ const WHATSAPP = "5531999340469";
 const areasDrCarlos = [
   "Terapia Cognitiva e Terapia do Esquema",
   "Psicoterapia infantil e da adolescência",
-  "Psicologia escolar",
 ];
 
 // Currículo do Dr. Carlos. Cada item se limita ao que ele informou, sem
@@ -21,7 +20,7 @@ const formacaoDrCarlos = [
   "Psicólogo pela UFMG (1989)",
   "Especialização em Psicologia Clínica, Psicopatologia e Psicoterapia Infantil pela Faculdade de Medicina da Universidade Federal de Minas Gerais – UFMG (1996–1997)",
   "Especialização em Adolescência pela Faculdade de Ciências Médicas de Minas Gerais (2000)",
-  "Especialista em Psicologia Clínica e em Psicologia Escolar pelo Conselho Regional de Psicologia de Minas Gerais (2001)",
+  "Especialista em Psicologia Clínica pelo Conselho Regional de Psicologia de Minas Gerais (2001)",
   "Formação em Terapia Cognitiva e em Terapia do Esquema pela Wainer Psicologia Cognitiva, de Porto Alegre, credenciada pela International Society of Schema Therapy (2014)",
 ];
 
